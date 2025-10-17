@@ -1,0 +1,5 @@
+# Core Libraries for PDF and Image Processing
+PyMuPDF
+opencv-python
+numpy
+Pillow
